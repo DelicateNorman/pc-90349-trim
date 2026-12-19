@@ -1,0 +1,5 @@
+No official checker. Supplemental numerical diagnostics only, NumPy 2.5.5.
+python3 -I -B submission/check.py
+Matched primal/dual thresholds: 45
+One-coordinate directional growth checks: 49
+Sampled alias derivative checks: 85
